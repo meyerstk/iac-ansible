@@ -48,6 +48,8 @@ all:
         # App Setup
         TL_OPENAI_KEY: ca3f0aae-5b53-485f-9243-b446002f5b38
         TR_OPENAI_KEY: c6f9ba3b-b2fd-4bc7-97cf-b4460031524e
+        GEOIP_MAXMIND_ID: c358f8ed-85ed-4d2c-87c2-b49500264128
+        GEOIP_MAXMIND_KEY: 4a1acea1-7896-45c7-8b50-b495002658c8
 
         # Usernames
         GF_USER: 43dc6e1e-9187-4972-a123-b446002aa21d
